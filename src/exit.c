@@ -26,7 +26,6 @@ void	ft_free_game(t_game *game)
 		free(game->tex_we);
 	if (game->map)
 		ft_matrix_free(&game->map);
-	free(game);
 }
 
 static void	free_structs(t_game *game)
